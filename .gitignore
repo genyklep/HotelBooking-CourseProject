@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/hotel.db
+.DS_Store
